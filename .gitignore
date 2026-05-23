@@ -1,0 +1,5 @@
+output/
+Prompt.md
+__pycache__/
+*.pyc
+.env
